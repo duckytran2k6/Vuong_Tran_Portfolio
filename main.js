@@ -10,7 +10,7 @@ const cardData = {
       link: { text: "View Repo", href: "https://github.com/duckytran2k6/CLI_QuackyENC" }
     },
     {
-      image: "images/wazuh_agent_dashboard.png",
+      image: "images/homelab_demo.png",
       imageAlt: "SOC Homelab screenshot",
       title: "SOC Homelab",
       description:
@@ -20,6 +20,15 @@ const cardData = {
   ],
 
   experiences: [
+    {
+      image: "images/western-brand.png",
+      imageAlt: "Western University",
+      title: "Peer Tutor",
+      description:
+        "Tutored first- and second-year students across 40+ hours of one-on-one sessions in Computer Organization and Information Systems. Broke down complex technical topics like ARM Assembly, SQL, and database design into clear, accessible steps, helping students raise their exam averages by 15%.",
+      meta: "@ Western University",
+      link: { text: "Visit website", href: "https://www.uwo.ca/index.html" }
+    },
     {
       image: "images/blake_burn_elementary.png",
       imageAlt: "Blakeburn Elementary",
