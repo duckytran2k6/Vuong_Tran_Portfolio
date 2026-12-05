@@ -10,7 +10,7 @@ const cardData = {
       link: { text: "View Repo", href: "https://github.com/duckytran2k6/CLI_QuackyENC" }
     },
     {
-      image: "images/homelab_demo.png",
+      image: "images/homelab.png",
       imageAlt: "SOC Homelab screenshot",
       title: "SOC Homelab",
       description:
