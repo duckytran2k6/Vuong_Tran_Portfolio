@@ -64,7 +64,7 @@ const cardData = {
       image: "images/tryhackme.png",
       imageAlt: "TryHackMe",
       details: [
-        { label: "Current Path", value: "SAL1" },
+        { label: "Current Path", value: "SAL1 (85%)" },
         { label: "Completed Path", value: "None" }
       ],
       button: { text: "View TryHackMe profile", href: "https://tryhackme.com/p/VuongD.Tran" }
