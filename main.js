@@ -67,7 +67,7 @@ const cardData = {
         { label: "Current Path", value: "SAL1" },
         { label: "Completed Path", value: "None" }
       ],
-      button: { text: "View TryHackMe profile", href: "https://tryhackme.com/p/vu0ng.tr4nduc" }
+      button: { text: "View TryHackMe profile", href: "https://tryhackme.com/p/VuongD.Tran" }
     },
     {
       image: "images/comptia_network+.png",
