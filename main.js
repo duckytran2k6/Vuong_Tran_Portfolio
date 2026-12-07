@@ -15,7 +15,8 @@ const cardData = {
       title: "SOC Homelab",
       description:
         "A SOC homelab environment built using an old laptop to provide an isolated and controlled environment. Includes automation scripts, multiple virtual machines, network segmentation, and a SIEM tool for security monitoring and alerting, hands-on experience in threat detection, incident response, and security analysis.",
-      meta: "Tool: Docker, Wazuh, libvirt, iptables, bash"
+      meta: "Tool: Docker, Wazuh, libvirt, iptables, bash, Tailscale, WireShark",
+      link: { text: "View Repo", href: "https://github.com/duckytran2k6/SOC-Home-Lab" }
     }
   ],
 
