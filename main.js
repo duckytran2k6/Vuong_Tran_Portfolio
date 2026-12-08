@@ -237,6 +237,13 @@ document.addEventListener("DOMContentLoaded", () => {
   menu.querySelectorAll("button").forEach(b => b.addEventListener("click", () => openPanel(b.dataset.id)));
   document.querySelectorAll(".quick-links button[data-id]").forEach(b => b.addEventListener("click", () => openPanel(b.dataset.id)));
 
+  document.querySelectorAll("#pane-about a[data-id]").forEach(a => {
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
+      openPanel(a.dataset.id);
+    });
+  });
+
   const formToggle = document.getElementById("form-toggle");
   const formWrap = document.getElementById("form-wrap");
 
